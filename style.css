@@ -1,0 +1,142 @@
+:root {
+  --primary: #0b5d6b;
+  --secondary: #146c94;
+  --accent: #f4b400;
+  --surface: #f3f8f7;
+  --text: #1f2937;
+  --nav-start: #eef8f6;
+  --nav-end: #dff1ee;
+  --bs-primary: #0b5d6b;
+  --bs-primary-rgb: 11, 93, 107;
+  --bs-link-color: #0b5d6b;
+  --bs-link-hover-color: #093f49;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  background: linear-gradient(180deg, #f7fbfa 0%, var(--surface) 100%);
+  color: var(--text);
+}
+.navbar {
+  background: linear-gradient(
+    120deg,
+    var(--nav-start),
+    var(--nav-end)
+  ) !important;
+  padding: 10px 100px;
+  border-bottom: 1px solid rgba(11, 93, 107, 0.15);
+  --bs-navbar-color: #1f2937;
+  --bs-navbar-hover-color: #0b5d6b;
+  --bs-navbar-active-color: #0b5d6b;
+  --bs-navbar-brand-color: #111827;
+  --bs-navbar-brand-hover-color: #0b5d6b;
+  --bs-navbar-toggler-border-color: rgba(11, 93, 107, 0.4);
+}
+.navbar-brand img {
+  height: 40px;
+  width: auto;
+}
+.navbar-brand {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.carousel-item img {
+  height: 90vh;
+  object-fit: cover;
+  filter: brightness(55%);
+}
+
+.carousel-caption {
+  background: rgba(11, 50, 73, 0.45);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.minister-card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.minister-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.minister-card img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-title {
+  min-height: 50px;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+section {
+  overflow: hidden;
+}
+
+.card {
+  border-radius: 15px;
+  background: #ffffff;
+}
+
+.profile-img {
+  object-fit: cover;
+}
+
+.badge {
+  font-size: 0.9rem;
+}
+
+.form-control {
+  border-radius: 10px;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  padding: 10px 30px;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #094a55;
+  border-color: #094a55;
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.bg-light {
+  background-color: #f5f9f8 !important;
+}
+
+footer {
+  background: linear-gradient(110deg, #12202c, #1d2f3d) !important;
+}
+
+footer {
+  margin-top: auto;
+}
